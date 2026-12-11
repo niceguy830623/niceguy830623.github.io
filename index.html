@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODELH · 분양 안내</title>
+<meta name="description" content="MODELH — 프리미엄 주거 분양 현장 안내. 현재 안내 중인 현장: 서초 PH1603.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css">
+<style>
+  :root{--navy:#1A2438;--navy2:#111A2B;--gold:#C9B27C;--gold-l:#E3D3A8;--cream:#F5F2EB;--ink:#232A3A;--mute:#6C6A62}
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:'Pretendard','Noto Sans KR',system-ui,-apple-system,sans-serif;background:var(--navy);color:var(--cream);
+       word-break:keep-all;-webkit-font-smoothing:antialiased;letter-spacing:-.01em;min-height:100vh;display:flex;flex-direction:column}
+  a{color:inherit;text-decoration:none}
+
+  .top{position:relative;overflow:hidden;background:
+      radial-gradient(1200px 520px at 50% -10%,rgba(201,178,124,.18),transparent 60%),
+      linear-gradient(180deg,#131C2D 0%,#1A2438 70%,#1B2540 100%)}
+  .top::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:56px 56px;pointer-events:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+
+  header{padding:26px 0 0}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.22em;font-size:15px}
+  .brand i{display:inline-block;width:26px;height:1.5px;background:var(--gold);border-radius:2px}
+
+  .hero{padding:88px 0 72px;text-align:center}
+  .kick{font-size:11.5px;letter-spacing:.32em;color:var(--gold);font-weight:700}
+  h1{margin:18px 0 0;font-size:clamp(30px,6.2vw,50px);line-height:1.22;letter-spacing:-.03em;font-weight:800}
+  h1 b{color:var(--gold-l);font-weight:800}
+  .lead{margin:20px auto 0;max-width:560px;color:#C8CEDA;font-size:clamp(14.5px,2.4vw,16.5px);line-height:1.85}
+  .rule{width:44px;height:2px;background:var(--gold);margin:32px auto 0;opacity:.85}
+
+  main{flex:1}
+  .list{padding:8px 0 96px}
+  .sect-h{display:flex;align-items:baseline;gap:12px;margin:0 0 22px}
+  .sect-h span{font-size:11.5px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+  .sect-h h2{margin:0;font-size:17px;font-weight:700;color:#EEF0F5;letter-spacing:-.01em}
+
+  .card{display:block;background:linear-gradient(180deg,#212C44 0%,#1B2438 100%);border:1px solid rgba(201,178,124,.34);
+        border-radius:18px;padding:26px 26px 24px;transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease;position:relative;overflow:hidden}
+  .card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 18px 40px -22px rgba(0,0,0,.8)}
+  .card .tag{display:inline-block;font-size:11px;letter-spacing:.18em;font-weight:700;color:#111A2B;background:var(--gold);
+             padding:5px 10px;border-radius:999px}
+  .card h3{margin:16px 0 0;font-size:clamp(21px,3.6vw,26px);font-weight:800;letter-spacing:-.025em;color:#F7F4EC}
+  .card p{margin:10px 0 0;color:#B9C1D0;font-size:14.5px;line-height:1.75}
+  .card .go{display:inline-flex;align-items:center;gap:9px;margin-top:22px;min-height:50px;padding:0 22px;border-radius:12px;
+            background:var(--gold);color:#141E31;font-weight:800;font-size:15.5px;letter-spacing:-.01em}
+  .card .go:hover{filter:brightness(1.07)}
+  .card .go svg{width:16px;height:16px}
+
+  .soon{display:flex;align-items:center;gap:14px;margin-top:18px;padding:20px 24px;border:1px dashed rgba(201,178,124,.32);
+        border-radius:16px;color:#8F98A8;font-size:14px}
+  .soon b{color:#C9CFDA;font-weight:700}
+
+  footer{border-top:1px solid rgba(255,255,255,.08);background:#141E31}
+  .foot{max-width:1080px;margin:0 auto;padding:26px 22px 34px;display:flex;flex-wrap:wrap;gap:10px 22px;
+        align-items:center;justify-content:space-between;color:#7E8798;font-size:12.5px;line-height:1.7}
+  .foot .b{letter-spacing:.22em;font-weight:700;color:#9AA3B3}
+  .foot .n{color:#6C7688}
+  @media(max-width:520px){.hero{padding:64px 0 56px}.list{padding-bottom:72px}.card{padding:22px}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/"><i></i>MODELH</a>
+    </header>
+
+    <div class="hero">
+      <p class="kick">PREMIUM RESIDENCE · 분양 안내</p>
+      <h1>프리미엄 주거,<br><b>MODELH</b>에서 안내합니다</h1>
+      <p class="lead">MODELH는 지금 분양 중인 주거 현장을 한 곳에서 보여 드리는 안내 페이지입니다.<br>
+        현장을 고르시면 상세 안내와 상담 방법을 바로 확인하실 수 있습니다.</p>
+      <div class="rule"></div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap list">
+    <div class="sect-h"><span>NOW</span><h2>현재 안내 중인 현장</h2></div>
+
+    <a class="card" href="/ph1603-seocho/">
+      <span class="tag">분양 중</span>
+      <h3>서초 PH1603</h3>
+      <p>서초구 프라이빗 오뜨 갤러리 · 단지 개요, 평면, 커뮤니티, 분양 조건까지<br class="pc"> 한 페이지에서 확인하세요.</p>
+      <span class="go">현장 상세 보기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+
+    <div class="soon">
+      <b>다음 현장 준비 중</b>
+      <span>새로운 분양 현장이 준비되면 이곳에 순서대로 안내됩니다.</span>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="foot">
+    <span class="b">MODELH</span>
+    <span class="n">분양 문의는 각 현장 안내 페이지의 상담 버튼을 이용해 주세요.</span>
+    <span class="n">© 2026 MODELH</span>
+  </div>
+</footer>
+
+</body>
+</html>
