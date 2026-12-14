@@ -2,13 +2,21 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<title>mobile preview 390x844</title>
+<title>mobile preview 390x844 (3 chunks)</title>
 <style>
-  html,body{margin:0;background:#dfe4ea;font-family:sans-serif}
-  .frame{width:390px;height:844px;margin:0;border:0;display:block;background:#fff}
+  html,body{margin:0;background:#c9d1db;font-family:sans-serif}
+  .row{display:flex;gap:14px;padding:10px;align-items:flex-start}
+  .clip{width:390px;height:844px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px #97a3b2}
+  .clip iframe{width:390px;height:2600px;border:0;display:block}
+  .c2 iframe{margin-top:-844px}
+  .c3 iframe{margin-top:-1688px}
 </style>
 </head>
 <body>
-<iframe class="frame" src="./index.html?v=1" width="390" height="844"></iframe>
+<div class="row">
+  <div class="clip c1"><iframe src="./index.html?v=2" scrolling="no"></iframe></div>
+  <div class="clip c2"><iframe src="./index.html?v=2" scrolling="no"></iframe></div>
+  <div class="clip c3"><iframe src="./index.html?v=2" scrolling="no"></iframe></div>
+</div>
 </body>
 </html>
