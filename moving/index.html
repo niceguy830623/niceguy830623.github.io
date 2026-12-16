@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0E7C7B">
 <title>이사·입주 한 번에 비교 | 이사 견적 · 입주청소 · 커튼 · 인터넷</title>
-<meta name="description" content="포장이사 가격비교부터 입주청소, 커튼·블라인드 무료 방문실측, 인터넷 가입 사은품까지 한 화면에서 무료로 비교 신청하세요.">
+<meta name="description" content="포장이사 견적 3곳 비교부터 입주청소, 커튼·블라인드 무료 방문실측, 인터넷 가입 사은품까지 한 화면에서 무료로 비교 신청하세요.">
 <meta property="og:title" content="이사·입주 한 번에 비교 | modelh.kr">
-<meta property="og:description" content="포장이사 견적 · 입주청소 · 커튼 블라인드 · 인터넷 가입 사은품을 한 번에 비교 신청하세요.">
+<meta property="og:description" content="포장이사 견적 3곳 비교 · 입주청소 · 커튼 블라인드 · 인터넷 가입 사은품을 한 번에 비교 신청하세요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://modelh.kr/moving/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E7C7B'/%3E%3Cpath d='M8 16.5 16 10l8 6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11 18v6h10v-6' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -92,13 +92,51 @@
     letter-spacing:-0.015em;
   }
 
+  /* 이사 3곳 비교 안내 */
+  .compare-intro{
+    margin-top:24px;
+    background:linear-gradient(135deg,#0E7C7B 0%,#0B5F5E 100%);
+    border-radius:var(--radius);
+    padding:19px 18px 17px;
+    color:#fff;
+    box-shadow:0 6px 18px rgba(14,124,123,.22);
+  }
+  .compare-intro .ci-kicker{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    background:rgba(255,255,255,.16);
+    border-radius:999px;
+    padding:4px 10px;
+    font-size:11.5px;
+    font-weight:750;
+    letter-spacing:-0.005em;
+  }
+  .compare-intro .ci-kicker svg{width:13px;height:13px;stroke:#fff;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .compare-intro h2{
+    margin:10px 0 0;
+    font-size:20px;
+    line-height:1.35;
+    font-weight:800;
+    letter-spacing:-0.03em;
+  }
+  .compare-intro p{
+    margin:7px 0 0;
+    font-size:13.5px;
+    line-height:1.6;
+    color:#D7F1EF;
+    letter-spacing:-0.015em;
+  }
+  .compare-intro p strong{color:#fff;font-weight:750}
+
   /* 카드 목록 */
   .cards{
     display:flex;
     flex-direction:column;
     gap:14px;
-    margin-top:24px;
+    margin-top:14px;
   }
+  .cards.first{margin-top:14px}
   a.card{
     display:block;
     background:var(--card);
@@ -189,6 +227,76 @@
     letter-spacing:-0.02em;
   }
   .cta svg{width:17px;height:17px;stroke:#fff;stroke-width:2.1;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+  /* 이사 업체 3곳 카드 */
+  .card.mover .fit{
+    margin:7px 0 0;
+    font-size:13.5px;
+    line-height:1.5;
+    font-weight:700;
+    color:#0B5F5E;
+    letter-spacing:-0.015em;
+  }
+  .traits{
+    list-style:none;
+    margin:12px 0 0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+  }
+  .traits li{
+    display:flex;
+    gap:8px;
+    align-items:flex-start;
+    font-size:13.5px;
+    line-height:1.5;
+    color:var(--ink-2);
+    letter-spacing:-0.015em;
+  }
+  .traits .tick{
+    flex:0 0 auto;
+    width:17px;height:17px;
+    margin-top:1.5px;
+    border-radius:50%;
+    background:var(--accent-soft);
+    color:#0B5F5E;
+    font-size:10.5px;
+    font-weight:800;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .traits li b{color:var(--ink);font-weight:700}
+  .cond{
+    margin:12px 0 0;
+    padding:8px 10px;
+    border-radius:10px;
+    background:#F7F9FB;
+    border:1px solid #EBF0F5;
+    font-size:12.5px;
+    line-height:1.5;
+    color:#566579;
+    letter-spacing:-0.01em;
+  }
+  .cond b{font-weight:700;color:#3E4C5E}
+
+  /* 구분 제목 */
+  .group-head{
+    margin:28px 2px 0;
+  }
+  .group-head h3{
+    margin:0;
+    font-size:18px;
+    line-height:1.35;
+    font-weight:800;
+    letter-spacing:-0.03em;
+  }
+  .group-head p{
+    margin:5px 0 0;
+    color:var(--muted);
+    font-size:13.5px;
+    line-height:1.55;
+    letter-spacing:-0.015em;
+  }
 
   /* 진행 안내 */
   section.howto{
@@ -305,77 +413,147 @@
       이사·입주 준비 한 화면에서
     </span>
     <h1>이사 견적부터<br><em>청소·커튼·인터넷</em>까지<br>한 번에 비교하세요</h1>
-    <p>전화 몇 통 대신, 필요한 항목만 골라 무료 견적을 신청하세요. 남긴 연락처로 담당자가 바로 안내해 드립니다.</p>
+    <p>포장이사는 아래 3곳 중 조건에 맞는 업체를 골라 무료 견적을 신청하세요. 남긴 연락처로 담당자가 바로 안내해 드립니다.</p>
   </header>
 
-  <main class="cards">
+  <main>
 
-    <a class="card" href="https://appu.kr/?i=12544787">
-      <div class="card-head">
-        <span class="icon">
-          <svg viewBox="0 0 24 24"><path d="M2.5 7.5h11v9h-11z"/><path d="M13.5 10.5h4l3.5 3v3h-7.5z"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
-        </span>
-        <span class="badge badge-blue">방문견적 무료</span>
-        <span class="step-no">01</span>
-      </div>
-      <h2>포장이사 가격비교</h2>
-      <p class="desc">원룸·가정·사무실 이사까지. <strong>2~3개 업체 방문 견적</strong>을 한 번 신청으로 비교해 보세요.</p>
-      <span class="cta">이사 견적 비교하기
-        <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
+    <section class="compare-intro" aria-label="이사 견적 비교 안내">
+      <span class="ci-kicker">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        이사 견적 2~3곳 비교 신청
       </span>
-    </a>
+      <h2>한 곳만 비교하지 말고,<br>2~3곳 견적을 받아보세요</h2>
+      <p>아래 이사 견적 서비스 중 내 상황에 맞는 업체를 <strong>2~3곳</strong> 골라 신청하면, 같은 조건의 견적을 나란히 비교해 고르기 쉬워집니다.</p>
+    </section>
 
-    <a class="card" href="https://appu.kr/?i=12544788">
-      <div class="card-head">
-        <span class="icon">
-          <svg viewBox="0 0 24 24"><path d="M9 3.5h6l.8 2.3H19v14.7H5V5.8h3.2z"/><path d="M9 8.5h6"/><path d="m15.5 11.2-4.8 4.8-2.6-2.6"/></svg>
-        </span>
-        <span class="badge badge-green">전국 업체 비교</span>
-        <span class="step-no">02</span>
-      </div>
-      <h2>입주·이사 청소</h2>
-      <p class="desc">전국 청소업체에 견적을 한 번에 요청하고, <strong>내 조건에 맞는 곳</strong>을 직접 골라 진행하세요.</p>
-      <span class="cta">청소 견적 받기
-        <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
-      </span>
-    </a>
+    <div class="cards first">
 
-    <a class="card" href="https://appu.kr/?i=12544786">
-      <div class="card-head">
-        <span class="icon">
-          <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M12 4v16M4 12h16"/><path d="M4 6.5h16"/></svg>
+      <a class="card mover" href="https://appu.kr/?i=12544787">
+        <div class="card-head">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+          </span>
+          <span class="badge badge-blue">후기 등급제</span>
+          <span class="step-no">01</span>
+        </div>
+        <h2>이사스토리 이사 가격비교</h2>
+        <p class="fit">후기·등급으로 검증된 우수업체를 추천받고 싶다면</p>
+        <ul class="traits">
+          <li><span class="tick">✓</span><span><b>고객평점 빅데이터</b>로 업체 등급을 매겨 우수업체 추천</span></li>
+          <li><span class="tick">✓</span><span>고객 후기 기반 <b>불량업체 3진아웃 퇴출제</b></span></li>
+          <li><span class="tick">✓</span><span><b>방문견적 업체 2곳·3곳 선택</b>, 소형(원룸)·사무실·생활서비스까지</span></li>
+        </ul>
+        <p class="cond"><b>가능 지역</b> 서울 성북·중랑, 경기 여주·이천·파주 등 일부 지역은 상담이 어려울 수 있어요.</p>
+        <span class="cta">이사스토리 견적 신청하기
+          <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
         </span>
-        <span class="badge badge-teal">실측·샘플 무료</span>
-        <span class="step-no">03</span>
-      </div>
-      <h2>커튼·블라인드 무료 방문견적</h2>
-      <p class="desc">창마다 다른 사이즈, <strong>전문가 무료 방문 실측</strong>으로 정확한 견적을 받아보세요.</p>
-      <span class="cta">무료 방문견적 신청
-        <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
-      </span>
-    </a>
+      </a>
 
-    <a class="card" href="https://appu.kr/?i=12544789">
-      <div class="card-head">
-        <span class="icon">
-          <svg viewBox="0 0 24 24"><path d="M2.5 15.5a9.5 9.5 0 0 1 19 0"/><path d="M6 15.5a6 6 0 0 1 12 0"/><path d="M9.5 15.5a2.5 2.5 0 0 1 5 0"/><circle cx="12" cy="18" r="1"/></svg>
+      <a class="card mover" href="https://appu.kr/?i=12545038">
+        <div class="card-head">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15.5 15.5 4.5 4.5"/></svg>
+          </span>
+          <span class="badge badge-teal">최대 3곳 비교</span>
+          <span class="step-no">02</span>
+        </div>
+        <h2>다이사 이사 가격비교</h2>
+        <p class="fit">전국 많은 업체 중 최대 3곳의 견적을 비교하고 싶다면</p>
+        <ul class="traits">
+          <li><span class="tick">✓</span><span>전국 <b>3,800개 이사업체</b> 중 <b>최대 3곳</b>까지 한 번에 비교</span></li>
+          <li><span class="tick">✓</span><span>실제 후기 <b>20만 건</b> 기반 업체 평가와 키워드 요약</span></li>
+          <li><span class="tick">✓</span><span><b>무료 방문 견적</b> · 전국 250개 지역 파트너 보유</span></li>
+        </ul>
+        <p class="cond"><b>신청 조건</b> 이사 날짜가 55일 이내일 때 견적 신청이 가능해요.</p>
+        <span class="cta">다이사 견적 신청하기
+          <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
         </span>
-        <span class="badge badge-amber">현금 사은품 지급</span>
-        <span class="step-no">04</span>
-      </div>
-      <h2>인터넷 가입 사은품 비교</h2>
-      <p class="desc">통신사별 요금과 <strong>현금 사은품</strong>을 함께 비교하고, 휴대폰 결합 할인까지 확인하세요.</p>
-      <span class="cta">사은품 확인하기
-        <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
-      </span>
-    </a>
+      </a>
+
+      <a class="card mover" href="https://appu.kr/?i=12545039">
+        <div class="card-head">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v4a2 2 0 0 0 2 2h2v-7H6"/><path d="M20 13v4a2 2 0 0 1-2 2h-2v-7h2"/></svg>
+          </span>
+          <span class="badge badge-green">2~3곳 매칭</span>
+          <span class="step-no">03</span>
+        </div>
+        <h2>모두이사 이사 가격비교</h2>
+        <p class="fit">이사와 함께 입주청소·인터넷까지 신청하고 싶다면</p>
+        <ul class="traits">
+          <li><span class="tick">✓</span><span>상담원이 <b>평점순 우수 업체 2~3곳</b>을 매칭</span></li>
+          <li><span class="tick">✓</span><span><b>국토교통부 허가·보험가입·실고객 후기</b> 등 상세정보 제공</span></li>
+          <li><span class="tick">✓</span><span><b>입주청소 연결</b>, 인터넷 통신사 이동(최대 지원금 48만원) 상담도 함께 신청</span></li>
+        </ul>
+        <p class="cond"><b>신청 조건</b> 이사 날짜가 60일 이내일 때 접수돼요. 불편 신고 시 즉각 중재로 문제를 해결합니다.</p>
+        <span class="cta">모두이사 견적 신청하기
+          <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
+        </span>
+      </a>
+
+    </div>
+
+    <div class="group-head">
+      <h3>이사와 함께 챙기면 좋은 것</h3>
+      <p>입주청소·커튼·인터넷도 필요한 것만 골라 무료로 비교 신청하세요.</p>
+    </div>
+
+    <div class="cards">
+
+      <a class="card" href="https://appu.kr/?i=12544788">
+        <div class="card-head">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M9 3.5h6l.8 2.3H19v14.7H5V5.8h3.2z"/><path d="M9 8.5h6"/><path d="m15.5 11.2-4.8 4.8-2.6-2.6"/></svg>
+          </span>
+          <span class="badge badge-green">전국 업체 비교</span>
+          <span class="step-no">04</span>
+        </div>
+        <h2>입주·이사 청소</h2>
+        <p class="desc">전국 청소업체에 견적을 한 번에 요청하고, <strong>내 조건에 맞는 곳</strong>을 직접 골라 진행하세요.</p>
+        <span class="cta">청소 견적 받기
+          <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
+        </span>
+      </a>
+
+      <a class="card" href="https://appu.kr/?i=12544786">
+        <div class="card-head">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M12 4v16M4 12h16"/><path d="M4 6.5h16"/></svg>
+          </span>
+          <span class="badge badge-teal">방문실측 무료</span>
+          <span class="step-no">05</span>
+        </div>
+        <h2>커튼·블라인드 무료 방문견적</h2>
+        <p class="desc">창마다 다른 사이즈, <strong>전문가 무료 방문 실측</strong>으로 정확한 견적을 받아보세요.</p>
+        <span class="cta">무료 방문견적 신청
+          <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
+        </span>
+      </a>
+
+      <a class="card" href="https://appu.kr/?i=12544789">
+        <div class="card-head">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M2.5 15.5a9.5 9.5 0 0 1 19 0"/><path d="M6 15.5a6 6 0 0 1 12 0"/><path d="M9.5 15.5a2.5 2.5 0 0 1 5 0"/><circle cx="12" cy="18" r="1"/></svg>
+          </span>
+          <span class="badge badge-amber">현금 사은품 지급</span>
+          <span class="step-no">06</span>
+        </div>
+        <h2>인터넷 가입 사은품 비교</h2>
+        <p class="desc">통신사별 요금과 <strong>현금 사은품</strong>을 함께 비교하고, 휴대폰 결합 할인까지 확인하세요.</p>
+        <span class="cta">사은품 확인하기
+          <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
+        </span>
+      </a>
+
+    </div>
 
   </main>
 
   <section class="howto">
     <h3>이렇게 진행돼요</h3>
     <ol>
-      <li><span class="num">1</span><span><b>원하는 항목만 신청</b><br>이사·청소·커튼·인터넷 중 필요한 것만 골라도 됩니다.</span></li>
+      <li><span class="num">1</span><span><b>원하는 항목만 신청</b><br>이사는 견적 서비스를 2~3곳 골라 신청하면 비교하기 좋고, 청소·커튼·인터넷은 필요한 것만 골라도 됩니다.</span></li>
       <li><span class="num">2</span><span><b>연락처로 견적 안내</b><br>신청한 업체 담당자가 전화로 일정과 금액을 안내합니다.</span></li>
       <li><span class="num">3</span><span><b>비교하고 직접 선택</b><br>금액과 조건을 비교한 뒤 원하는 업체와 계약하세요.</span></li>
     </ol>
@@ -385,6 +563,14 @@
     <details>
       <summary>신청하면 비용이 발생하나요?<span class="plus"></span></summary>
       <p>아니요. 견적 신청과 방문 실측까지 무료이며, 계약은 안내받은 조건을 비교한 뒤 직접 결정하시면 됩니다.</p>
+    </details>
+    <details>
+      <summary>이사 업체는 꼭 3곳에 신청해야 하나요?<span class="plus"></span></summary>
+      <p>아니요. 1곳만 신청해도 되고, 2~3곳에 신청하면 같은 조건의 견적을 나란히 비교해 고르기 좋습니다. 이사 날짜가 정해져 있다면 미리 신청해 두세요.</p>
+    </details>
+    <details>
+      <summary>이사 날짜는 언제까지 신청해야 하나요?<span class="plus"></span></summary>
+      <p>업체마다 접수 가능한 이사 날짜 기준과 가능 지역이 다릅니다. 각 카드에 표시된 신청 조건·가능 지역을 확인해 주세요.</p>
     </details>
     <details>
       <summary>여러 항목을 한 번에 신청해도 되나요?<span class="plus"></span></summary>
