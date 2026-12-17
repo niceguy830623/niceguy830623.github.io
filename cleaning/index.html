@@ -398,50 +398,22 @@
     letter-spacing:-0.015em;
   }
 
-  /* 사업자 정보 (푸터) */
+  /* 사업자 정보 (푸터) - 일반 사이트 하단 고지처럼 작고 은은하게 */
   footer{
     margin-top:24px;
-    padding:20px 4px 8px;
+    padding:16px 2px 4px;
     border-top:1px solid var(--line);
-    color:#8494A6;
-    font-size:12px;
-    line-height:1.65;
-    letter-spacing:-0.01em;
+    color:#9CA3AF;
+    font-size:11px;
+    font-weight:400;
+    line-height:1.72;
+    letter-spacing:0;
   }
-  footer .disc{
-    display:block;
-    color:#6B7A8C;
-    font-weight:600;
-  }
-  footer p{margin:10px 0 0}
-  .biz{
-    margin-top:14px;
-    padding:14px 14px 13px;
-    border-radius:12px;
-    background:#EEF2F6;
-    border:1px solid #E1E8EF;
-  }
-  .biz .biz-name{
-    margin:0;
-    color:#2C3A4B;
-    font-size:13.5px;
-    font-weight:800;
-    letter-spacing:-0.02em;
-    line-height:1.4;
-  }
-  .biz dl{
-    margin:8px 0 0;
-    display:grid;
-    grid-template-columns:auto 1fr;
-    gap:2px 10px;
-    font-size:11.5px;
-    line-height:1.6;
-    color:#5A6675;
-    letter-spacing:-0.005em;
-  }
-  .biz dt{color:#7A8798;white-space:nowrap}
-  .biz dd{margin:0}
-  footer .copy{margin-top:12px;color:#9AA6B4;font-size:11.5px}
+  footer p{margin:0 0 4px}
+  footer p:last-child{margin-bottom:0}
+  footer p b,footer p strong{font-weight:400}
+  footer .biz{margin:8px 0 0;color:#9CA3AF}
+  footer .copy{margin-top:10px;color:#B6BEC9;font-size:10.5px}
 </style>
 
 <!-- Meta Pixel Code -->
@@ -593,20 +565,10 @@ src="https://www.facebook.com/tr?id=1131739679697304&ev=PageView&noscript=1"
   </section>
 
   <footer>
-    <span class="disc">이 페이지는 애드릭스 제휴 홍보를 통해 소정의 수수료를 지급받습니다.</span>
+    <p>이 페이지는 애드릭스 제휴 홍보를 통해 소정의 수수료를 지급받습니다.</p>
     <p>각 서비스의 상담·계약은 해당 업체와 직접 진행되며, 표시된 조건은 업체 사정에 따라 달라질 수 있습니다.</p>
-    <p>이 페이지는 <b>힐스테이트공인중개사사무소</b>가 운영하는 무료 견적 비교 안내 페이지입니다.</p>
-
-    <div class="biz">
-      <p class="biz-name">힐스테이트공인중개사사무소</p>
-      <dl>
-        <dt>대표자</dt><dd>이광영</dd>
-        <dt>사업자등록번호</dt><dd>297-05-02043</dd>
-        <dt>사업장 주소</dt><dd>서울특별시 동대문구 왕산로 250, 1층 101호 일부</dd>
-        <dt>업태 / 종목</dt><dd>부동산업 / 부동산매매</dd>
-      </dl>
-    </div>
-
+    <p>이 페이지는 힐스테이트공인중개사사무소가 운영하는 무료 견적 비교 안내 페이지입니다.</p>
+    <p class="biz">상호 : 힐스테이트공인중개사사무소 | 대표 : 이광영 | 사업자등록번호 : 297-05-02043<br>주소 : 서울특별시 동대문구 왕산로 250, 1층 101호 일부 | 업태/종목 : 부동산업/부동산매매</p>
     <p class="copy">© modelh.kr</p>
   </footer>
 
