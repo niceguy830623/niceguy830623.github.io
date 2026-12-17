@@ -150,6 +150,16 @@
     transition:transform .16s ease,box-shadow .16s ease;
   }
   a.card:active{transform:scale(.985);box-shadow:0 2px 10px rgba(15,23,42,.08)}
+  .card-photo{
+    display:block;
+    width:calc(100% + 40px);
+    height:auto;
+    aspect-ratio:16 / 9;
+    object-fit:cover;
+    margin:-20px -20px 18px;
+    border-radius:var(--radius) var(--radius) 0 0;
+    background:#E9EEF3;
+  }
   .card-head{
     display:flex;
     align-items:center;
@@ -476,6 +486,7 @@ src="https://www.facebook.com/tr?id=1131739679697304&ev=PageView&noscript=1"
     <div class="cards first">
 
       <a class="card" href="https://appu.kr/?i=12544788" target="_blank" rel="sponsored noopener" data-fb-name="입주청소·거주청소 견적" data-fb-category="청소" data-fb-id="12544788">
+        <img class="card-photo" src="img/cleaning.webp" width="960" height="540" alt="햇빛이 드는 깨끗한 거실" loading="eager" fetchpriority="high" decoding="async">
         <div class="card-head">
           <span class="icon">
             <svg viewBox="0 0 24 24"><path d="M9 3.5h6l.8 2.3H19v14.7H5V5.8h3.2z"/><path d="M9 8.5h6"/><path d="m15.5 11.2-4.8 4.8-2.6-2.6"/></svg>
@@ -497,6 +508,7 @@ src="https://www.facebook.com/tr?id=1131739679697304&ev=PageView&noscript=1"
       </a>
 
       <a class="card" href="https://appu.kr/?i=12544786" target="_blank" rel="sponsored noopener" data-fb-name="커튼·블라인드 무료 방문견적" data-fb-category="커튼" data-fb-id="12544786">
+        <img class="card-photo" src="img/curtain.webp" width="960" height="540" alt="속커튼과 암막커튼을 함께 단 거실 창" loading="lazy" decoding="async">
         <div class="card-head">
           <span class="icon">
             <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M12 4v16M4 12h16"/><path d="M4 6.5h16"/></svg>
@@ -518,6 +530,7 @@ src="https://www.facebook.com/tr?id=1131739679697304&ev=PageView&noscript=1"
       </a>
 
       <a class="card" href="https://appu.kr/?i=12544789" target="_blank" rel="sponsored noopener" data-fb-name="인터넷 가입 사은품 비교" data-fb-category="인터넷" data-fb-id="12544789">
+        <img class="card-photo" src="img/internet.webp" width="960" height="540" alt="TV와 공유기를 설치한 거실" loading="lazy" decoding="async">
         <div class="card-head">
           <span class="icon">
             <svg viewBox="0 0 24 24"><path d="M2.5 15.5a9.5 9.5 0 0 1 19 0"/><path d="M6 15.5a6 6 0 0 1 12 0"/><path d="M9.5 15.5a2.5 2.5 0 0 1 5 0"/><circle cx="12" cy="18" r="1"/></svg>
