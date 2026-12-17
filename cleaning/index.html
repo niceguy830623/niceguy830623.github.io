@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E7C7B">
+<title>입주청소·커튼·인터넷 무료 견적 비교 | 힐스테이트공인중개사사무소</title>
+<meta name="description" content="입주청소와 거주청소, 커튼·블라인드 방문실측, 인터넷 가입 사은품까지 한 화면에서 무료로 비교 신청하세요. 힐스테이트공인중개사사무소가 운영하는 견적 비교 안내 페이지입니다.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="입주청소·커튼·인터넷 무료 견적 비교 | modelh.kr">
+<meta property="og:description" content="입주청소 · 커튼 블라인드 무료 방문실측 · 인터넷 가입 사은품을 한 번에 비교 신청하세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://modelh.kr/cleaning/">
+<link rel="canonical" href="https://modelh.kr/cleaning/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E7C7B'/%3E%3Cpath d='M9 14h14M9 18h14M9 22h9' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M20 7l3 3-3 3' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --ink:#0F172A;
+    --ink-2:#334155;
+    --muted:#64748B;
+    --line:#E7ECF2;
+    --bg:#F4F6F9;
+    --card:#FFFFFF;
+    --accent:#0E7C7B;
+    --accent-soft:#E6F4F3;
+    --cta:#111C2E;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    letter-spacing:-0.01em;
+    word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:430px;
+    margin:0 auto;
+    padding:0 18px calc(28px + env(safe-area-inset-bottom));
+  }
+
+  /* 대가성 문구 - 본문 첫 부분 */
+  .disclosure{
+    background:#FFF8E6;
+    border-bottom:1px solid #F2E3BC;
+    color:#7A5B10;
+    font-size:12px;
+    line-height:1.5;
+    letter-spacing:-0.005em;
+    padding:9px 18px calc(9px + env(safe-area-inset-top));
+    text-align:center;
+  }
+  .disclosure b{font-weight:700}
+
+  header.hero{
+    padding:34px 0 10px;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    background:var(--accent-soft);
+    color:#0B5F5E;
+    font-size:12.5px;
+    font-weight:700;
+    padding:7px 12px;
+    border-radius:999px;
+  }
+  .eyebrow svg{width:13px;height:13px;stroke:#0B5F5E;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  h1{
+    margin:16px 0 0;
+    font-size:29px;
+    line-height:1.34;
+    font-weight:800;
+    letter-spacing:-0.035em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--accent);
+  }
+  .hero p{
+    margin:12px 0 0;
+    color:var(--muted);
+    font-size:15px;
+    line-height:1.6;
+    letter-spacing:-0.015em;
+  }
+
+  /* 상단 안내 배너 */
+  .compare-intro{
+    margin-top:24px;
+    background:linear-gradient(135deg,#0E7C7B 0%,#0B5F5E 100%);
+    border-radius:var(--radius);
+    padding:19px 18px 17px;
+    color:#fff;
+    box-shadow:0 6px 18px rgba(14,124,123,.22);
+  }
+  .compare-intro .ci-kicker{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    background:rgba(255,255,255,.16);
+    border-radius:999px;
+    padding:4px 10px;
+    font-size:11.5px;
+    font-weight:750;
+    letter-spacing:-0.005em;
+  }
+  .compare-intro .ci-kicker svg{width:13px;height:13px;stroke:#fff;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .compare-intro h2{
+    margin:10px 0 0;
+    font-size:20px;
+    line-height:1.35;
+    font-weight:800;
+    letter-spacing:-0.03em;
+  }
+  .compare-intro p{
+    margin:7px 0 0;
+    font-size:13.5px;
+    line-height:1.6;
+    color:#D7F1EF;
+    letter-spacing:-0.015em;
+  }
+  .compare-intro p strong{color:#fff;font-weight:750}
+
+  /* 카드 목록 */
+  .cards{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    margin-top:14px;
+  }
+  .cards.first{margin-top:14px}
+  a.card{
+    display:block;
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:20px 20px 18px;
+    text-decoration:none;
+    color:inherit;
+    box-shadow:0 4px 16px rgba(15,23,42,.06),0 1px 3px rgba(15,23,42,.04);
+    transition:transform .16s ease,box-shadow .16s ease;
+  }
+  a.card:active{transform:scale(.985);box-shadow:0 2px 10px rgba(15,23,42,.08)}
+  .card-head{
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .icon{
+    width:40px;height:40px;
+    border-radius:12px;
+    background:var(--accent-soft);
+    display:flex;align-items:center;justify-content:center;
+    flex:0 0 auto;
+  }
+  .icon svg{width:21px;height:21px;stroke:var(--accent);stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .badge{
+    margin-left:auto;
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+    height:24px;
+    padding:0 10px;
+    border-radius:999px;
+    font-size:11.5px;
+    font-weight:750;
+    letter-spacing:-0.015em;
+    white-space:nowrap;
+  }
+  .badge::before{
+    content:"";
+    flex:0 0 auto;
+    width:5px;height:5px;
+    border-radius:50%;
+    background:currentColor;
+  }
+  .badge-green{background:#E6F5EC;color:#0F7A46}
+  .badge-amber{background:#FEF3E0;color:#9A6408}
+  .badge-teal{
+    background:linear-gradient(135deg,#0E7C7B 0%,#0A6362 100%);
+    color:#fff;
+    box-shadow:0 2px 7px rgba(14,124,123,.26);
+  }
+  .badge-teal::before{background:#9FE3E0}
+  .step-no{
+    margin-left:8px;
+    font-size:12px;
+    font-weight:700;
+    color:#B4BECC;
+    letter-spacing:0.04em;
+  }
+  .card h2{
+    margin:14px 0 0;
+    font-size:19.5px;
+    line-height:1.35;
+    font-weight:750;
+    letter-spacing:-0.03em;
+  }
+  .card .fit{
+    margin:7px 0 0;
+    font-size:13.5px;
+    line-height:1.5;
+    font-weight:700;
+    color:#0B5F5E;
+    letter-spacing:-0.015em;
+  }
+  .card .desc{
+    margin:6px 0 0;
+    font-size:14px;
+    line-height:1.55;
+    color:var(--muted);
+    letter-spacing:-0.015em;
+  }
+  .card .desc strong{color:var(--ink-2);font-weight:600}
+  .traits{
+    list-style:none;
+    margin:12px 0 0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+  }
+  .traits li{
+    display:flex;
+    gap:8px;
+    align-items:flex-start;
+    font-size:13.5px;
+    line-height:1.5;
+    color:var(--ink-2);
+    letter-spacing:-0.015em;
+  }
+  .traits .tick{
+    flex:0 0 auto;
+    width:17px;height:17px;
+    margin-top:1.5px;
+    border-radius:50%;
+    background:var(--accent-soft);
+    color:#0B5F5E;
+    font-size:10.5px;
+    font-weight:800;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .traits li b{color:var(--ink);font-weight:700}
+  .cond{
+    margin:12px 0 0;
+    padding:8px 10px;
+    border-radius:10px;
+    background:#F7F9FB;
+    border:1px solid #EBF0F5;
+    font-size:12.5px;
+    line-height:1.5;
+    color:#566579;
+    letter-spacing:-0.01em;
+  }
+  .cond b{font-weight:700;color:#3E4C5E}
+  .cta{
+    margin-top:15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    height:52px;
+    border-radius:13px;
+    background:var(--cta);
+    color:#fff;
+    font-size:16px;
+    font-weight:700;
+    letter-spacing:-0.02em;
+  }
+  .cta svg{width:17px;height:17px;stroke:#fff;stroke-width:2.1;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+  /* 구분 제목 */
+  .group-head{
+    margin:28px 2px 0;
+  }
+  .group-head h3{
+    margin:0;
+    font-size:18px;
+    line-height:1.35;
+    font-weight:800;
+    letter-spacing:-0.03em;
+  }
+  .group-head p{
+    margin:5px 0 0;
+    color:var(--muted);
+    font-size:13.5px;
+    line-height:1.55;
+    letter-spacing:-0.015em;
+  }
+
+  /* 진행 안내 */
+  section.howto{
+    margin-top:26px;
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:20px;
+    box-shadow:0 4px 16px rgba(15,23,42,.05);
+  }
+  section.howto h3{
+    margin:0 0 4px;
+    font-size:16px;
+    font-weight:750;
+    letter-spacing:-0.025em;
+  }
+  .howto ol{
+    list-style:none;
+    margin:12px 0 0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  .howto li{
+    display:flex;
+    gap:11px;
+    align-items:flex-start;
+    font-size:14px;
+    color:var(--ink-2);
+    letter-spacing:-0.015em;
+  }
+  .howto li b{color:var(--ink);font-weight:700}
+  .num{
+    flex:0 0 auto;
+    width:22px;height:22px;
+    border-radius:50%;
+    background:var(--accent-soft);
+    color:#0B5F5E;
+    font-size:11.5px;
+    font-weight:800;
+    display:flex;align-items:center;justify-content:center;
+    margin-top:1px;
+  }
+
+  /* FAQ */
+  section.faq{
+    margin-top:14px;
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:6px 20px;
+    box-shadow:0 4px 16px rgba(15,23,42,.05);
+  }
+  details{
+    border-top:1px solid var(--line);
+    padding:15px 0;
+  }
+  details:first-of-type{border-top:0}
+  summary{
+    list-style:none;
+    cursor:pointer;
+    font-size:14.5px;
+    font-weight:650;
+    letter-spacing:-0.02em;
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    align-items:center;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary .plus{
+    flex:0 0 auto;
+    width:18px;height:18px;position:relative;
+  }
+  summary .plus::before,summary .plus::after{
+    content:"";position:absolute;background:#94A3B8;border-radius:2px;
+  }
+  summary .plus::before{left:0;top:8px;width:18px;height:2px}
+  summary .plus::after{left:8px;top:0;width:2px;height:18px;transition:transform .16s ease}
+  details[open] summary .plus::after{transform:scaleY(0)}
+  details p{
+    margin:9px 0 0;
+    font-size:13.5px;
+    line-height:1.62;
+    color:var(--muted);
+    letter-spacing:-0.015em;
+  }
+
+  /* 사업자 정보 (푸터) */
+  footer{
+    margin-top:24px;
+    padding:20px 4px 8px;
+    border-top:1px solid var(--line);
+    color:#8494A6;
+    font-size:12px;
+    line-height:1.65;
+    letter-spacing:-0.01em;
+  }
+  footer .disc{
+    display:block;
+    color:#6B7A8C;
+    font-weight:600;
+  }
+  footer p{margin:10px 0 0}
+  .biz{
+    margin-top:14px;
+    padding:14px 14px 13px;
+    border-radius:12px;
+    background:#EEF2F6;
+    border:1px solid #E1E8EF;
+  }
+  .biz .biz-name{
+    margin:0;
+    color:#2C3A4B;
+    font-size:13.5px;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    line-height:1.4;
+  }
+  .biz dl{
+    margin:8px 0 0;
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:2px 10px;
+    font-size:11.5px;
+    line-height:1.6;
+    color:#5A6675;
+    letter-spacing:-0.005em;
+  }
+  .biz dt{color:#7A8798;white-space:nowrap}
+  .biz dd{margin:0}
+  footer .copy{margin-top:12px;color:#9AA6B4;font-size:11.5px}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1131739679697304');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1131739679697304&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<div class="disclosure">이 페이지는 애드릭스 제휴 홍보를 통해 <b>소정의 수수료</b>를 지급받습니다.</div>
+
+<div class="wrap">
+
+  <header class="hero">
+    <span class="eyebrow">
+      <svg viewBox="0 0 24 24"><path d="M3 9.5 12 3l9 6.5"/><path d="M5.5 11v9h13v-9"/></svg>
+      입주 준비 한 화면에서
+    </span>
+    <h1>입주청소부터<br><em>커튼·인터넷</em>까지<br>한 번에 비교하세요</h1>
+    <p>새집에 들어가기 전에 필요한 청소·커튼·인터넷을 한 번에 무료로 비교 신청하고, 내 조건에 맞는 곳을 직접 고르세요.</p>
+  </header>
+
+  <main>
+
+    <section class="compare-intro" aria-label="무료 견적 비교 안내">
+      <span class="ci-kicker">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        필요한 항목만 골라 신청
+      </span>
+      <h2>입주 전에 필요한 것만,<br>무료로 견적 비교하세요</h2>
+      <p>입주청소·커튼·인터넷 중 <strong>필요한 항목만</strong> 골라 신청하면 됩니다. 신청과 방문 실측은 무료이고, 조건을 비교한 뒤 원하는 업체와 직접 계약하세요.</p>
+    </section>
+
+    <div class="cards first">
+
+      <a class="card" href="https://appu.kr/?i=12544788" target="_blank" rel="sponsored noopener" data-fb-name="입주청소·거주청소 견적" data-fb-category="청소" data-fb-id="12544788">
+        <div class="card-head">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M9 3.5h6l.8 2.3H19v14.7H5V5.8h3.2z"/><path d="M9 8.5h6"/><path d="m15.5 11.2-4.8 4.8-2.6-2.6"/></svg>
+          </span>
+          <span class="badge badge-green">전국 업체 비교</span>
+          <span class="step-no">01</span>
+        </div>
+        <h2>입주청소 · 거주청소</h2>
+        <p class="fit">새집 입주 전, 묵은 집 거주청소까지 한 번에 견적을 비교하고 싶다면</p>
+        <ul class="traits">
+          <li><span class="tick">✓</span><span><b>전국 청소업체</b>에 견적을 한 번에 요청</span></li>
+          <li><span class="tick">✓</span><span>내 집 평수·오염도에 맞는 <b>조건별 견적</b>을 비교</span></li>
+          <li><span class="tick">✓</span><span>입주청소·거주청소·상가청소 중 <b>필요한 것만</b> 신청</span></li>
+        </ul>
+        <p class="cond"><b>진행 방식</b> 남긴 연락처로 담당자가 연락해 일정과 금액을 안내해 드려요.</p>
+        <span class="cta">청소 견적 받기
+          <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
+        </span>
+      </a>
+
+      <a class="card" href="https://appu.kr/?i=12544786" target="_blank" rel="sponsored noopener" data-fb-name="커튼·블라인드 무료 방문견적" data-fb-category="커튼" data-fb-id="12544786">
+        <div class="card-head">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M12 4v16M4 12h16"/><path d="M4 6.5h16"/></svg>
+          </span>
+          <span class="badge badge-teal">방문실측 무료</span>
+          <span class="step-no">02</span>
+        </div>
+        <h2>커튼·블라인드 무료 방문견적</h2>
+        <p class="fit">창마다 다른 사이즈, 전문가 방문 실측으로 정확한 견적을 받고 싶다면</p>
+        <ul class="traits">
+          <li><span class="tick">✓</span><span>창호 실측부터 제작·설치까지 <b>전문가 무료 방문</b></span></li>
+          <li><span class="tick">✓</span><span>암막커튼·속커튼·블라인드 등 <b>원하는 타입</b>으로 견적</span></li>
+          <li><span class="tick">✓</span><span>샘플로 소재·색상을 눈으로 확인한 뒤 결정</span></li>
+        </ul>
+        <p class="cond"><b>진행 방식</b> 방문 실측과 견적은 무료이며, 계약은 비교 후 직접 결정하시면 됩니다.</p>
+        <span class="cta">무료 방문견적 신청
+          <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
+        </span>
+      </a>
+
+      <a class="card" href="https://appu.kr/?i=12544789" target="_blank" rel="sponsored noopener" data-fb-name="인터넷 가입 사은품 비교" data-fb-category="인터넷" data-fb-id="12544789">
+        <div class="card-head">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M2.5 15.5a9.5 9.5 0 0 1 19 0"/><path d="M6 15.5a6 6 0 0 1 12 0"/><path d="M9.5 15.5a2.5 2.5 0 0 1 5 0"/><circle cx="12" cy="18" r="1"/></svg>
+          </span>
+          <span class="badge badge-amber">현금 사은품 지급</span>
+          <span class="step-no">03</span>
+        </div>
+        <h2>인터넷 가입 사은품 비교</h2>
+        <p class="fit">통신사별 요금과 현금 사은품을 함께 비교하고 싶다면</p>
+        <ul class="traits">
+          <li><span class="tick">✓</span><span>통신사별 <b>요금제·현금 사은품</b>을 한 번에 비교</span></li>
+          <li><span class="tick">✓</span><span>휴대폰·TV <b>결합 할인</b>까지 함께 확인</span></li>
+          <li><span class="tick">✓</span><span>설치 가능일까지 상담원이 안내</span></li>
+        </ul>
+        <p class="cond"><b>진행 방식</b> 상담 신청 후 통신사 조건을 안내받고, 원하는 상품만 가입하세요.</p>
+        <span class="cta">사은품 확인하기
+          <svg viewBox="0 0 24 24"><path d="M5 12h13"/><path d="m12.5 6 6 6-6 6"/></svg>
+        </span>
+      </a>
+
+    </div>
+
+  </main>
+
+  <section class="howto">
+    <h3>이렇게 진행돼요</h3>
+    <ol>
+      <li><span class="num">1</span><span><b>필요한 항목만 신청</b><br>입주청소·커튼·인터넷 중 지금 필요한 것만 골라 신청하면 됩니다.</span></li>
+      <li><span class="num">2</span><span><b>연락처로 견적 안내</b><br>신청한 업체 담당자가 전화로 일정과 금액을 안내합니다.</span></li>
+      <li><span class="num">3</span><span><b>비교하고 직접 선택</b><br>금액과 조건을 비교한 뒤 원하는 업체와 계약하세요.</span></li>
+    </ol>
+  </section>
+
+  <section class="faq">
+    <details>
+      <summary>신청하면 비용이 발생하나요?<span class="plus"></span></summary>
+      <p>아니요. 견적 신청과 커튼 방문 실측까지 무료이며, 계약은 안내받은 조건을 비교한 뒤 직접 결정하시면 됩니다.</p>
+    </details>
+    <details>
+      <summary>입주청소는 언제 신청하는 게 좋나요?<span class="plus"></span></summary>
+      <p>보통 입주일 1~2주 전에 신청하면 원하는 날짜와 시간대를 잡기 좋습니다. 평수와 오염 정도에 따라 소요 시간이 달라지니 상담 때 함께 알려 주세요.</p>
+    </details>
+    <details>
+      <summary>커튼 방문 실측은 얼마나 걸리나요?<span class="plus"></span></summary>
+      <p>집 구조와 창 개수에 따라 다르지만 보통 20~30분 정도입니다. 실측 후 소재·색상 샘플을 확인하고 견적을 받아 결정하시면 됩니다.</p>
+    </details>
+    <details>
+      <summary>여러 항목을 한 번에 신청해도 되나요?<span class="plus"></span></summary>
+      <p>가능합니다. 입주일이 정해져 있다면 청소·커튼·인터넷을 함께 신청하실 때 일정을 맞추기 편합니다.</p>
+    </details>
+    <details>
+      <summary>문의는 어디로 하면 되나요?<span class="plus"></span></summary>
+      <p>신청 후 남겨주신 연락처로 담당자가 직접 연락드립니다. 각 서비스의 상담과 계약은 해당 업체와 진행됩니다.</p>
+    </details>
+  </section>
+
+  <footer>
+    <span class="disc">이 페이지는 애드릭스 제휴 홍보를 통해 소정의 수수료를 지급받습니다.</span>
+    <p>각 서비스의 상담·계약은 해당 업체와 직접 진행되며, 표시된 조건은 업체 사정에 따라 달라질 수 있습니다.</p>
+    <p>이 페이지는 <b>힐스테이트공인중개사사무소</b>가 운영하는 무료 견적 비교 안내 페이지입니다.</p>
+
+    <div class="biz">
+      <p class="biz-name">힐스테이트공인중개사사무소</p>
+      <dl>
+        <dt>대표자</dt><dd>이광영</dd>
+        <dt>사업자등록번호</dt><dd>297-05-02043</dd>
+        <dt>사업장 주소</dt><dd>서울특별시 동대문구 왕산로 250, 1층 101호 일부</dd>
+        <dt>업태 / 종목</dt><dd>부동산업 / 부동산매매</dd>
+      </dl>
+    </div>
+
+    <p class="copy">© modelh.kr</p>
+  </footer>
+
+</div>
+
+<script>
+/* 견적 신청(제휴 링크) 클릭 → Meta 표준 전환 이벤트 Lead */
+(function () {
+  var cards = document.querySelectorAll('a.card[data-fb-name]');
+  function sendLead(card) {
+    if (typeof window.fbq !== 'function') return;
+    var params = {
+      content_name: card.getAttribute('data-fb-name'),
+      content_category: card.getAttribute('data-fb-category') || undefined,
+      content_type: 'product'
+    };
+    var id = card.getAttribute('data-fb-id');
+    if (id) params.content_ids = [id];
+    window.fbq('track', 'Lead', params);
+  }
+  for (var i = 0; i < cards.length; i++) {
+    cards[i].addEventListener('click', function () { sendLead(this); }, false);
+  }
+})();
+</script>
+</body>
+</html>
