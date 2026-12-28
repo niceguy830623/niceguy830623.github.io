@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>광고대행 · 영상 제작 포트폴리오 | MODELH</title>
-<meta name="description" content="MODELH 광고대행 포트폴리오 — 기획·대본·영상·편집·BGM·자막 풀 제작. 알카메디 알칼리 이온수기 다큐멘터리형 숏폼 광고 (9:16 · 46초)를 비롯한 제작 작업물을 소개합니다.">
-<meta property="og:title" content="광고대행 · 영상 제작 포트폴리오 | MODELH">
-<meta property="og:description" content="기획·대본·영상·편집·BGM·자막까지 풀 제작한 광고 영상 포트폴리오.">
+<title>메타 광고 · 숏폼 영상 · 홈페이지 제작 포트폴리오 | MODELH</title>
+<meta name="description" content="MODELH의 메타 광고 · 숏폼 영상 · 홈페이지(전환 랜딩) 제작 포트폴리오. 9:16 다큐형·캐릭터 숏폼 광고, 분양·제휴 비교견적 전환 랜딩페이지, 쇼핑 큐레이션 웹까지 실제 작업물 5건을 소개합니다.">
+<meta property="og:title" content="메타 광고 · 숏폼 영상 · 홈페이지 제작 포트폴리오 | MODELH">
+<meta property="og:description" content="메타 광고 소재(9:16 릴스·피드) · 전환 랜딩페이지 · 메타 픽셀 세팅까지 한 흐름으로 만드는 MODELH의 제작 포트폴리오.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://modelh.kr/portfolio/">
 <meta property="og:image" content="https://modelh.kr/assets/portfolio/poster_alkamedi_doc01_v3.jpg">
@@ -18,6 +18,7 @@
   body{font-family:'Pretendard','Noto Sans KR',system-ui,-apple-system,sans-serif;background:var(--navy);color:var(--cream);
        word-break:keep-all;-webkit-font-smoothing:antialiased;letter-spacing:-.01em;min-height:100vh;display:flex;flex-direction:column}
   a{color:inherit;text-decoration:none}
+  [hidden]{display:none!important}
 
   .top{position:relative;overflow:hidden;background:
       radial-gradient(1200px 520px at 50% -10%,rgba(201,178,124,.18),transparent 60%),
@@ -35,22 +36,33 @@
 
   .hero{padding:72px 0 64px;text-align:center}
   .kick{font-size:11.5px;letter-spacing:.32em;color:var(--gold);font-weight:700}
-  h1{margin:18px 0 0;font-size:clamp(28px,5.6vw,46px);line-height:1.24;letter-spacing:-.03em;font-weight:800}
+  h1{margin:18px 0 0;font-size:clamp(27px,5.2vw,44px);line-height:1.26;letter-spacing:-.03em;font-weight:800}
   h1 b{color:var(--gold-l);font-weight:800}
-  .lead{margin:20px auto 0;max-width:600px;color:#C8CEDA;font-size:clamp(14.5px,2.4vw,16.5px);line-height:1.85}
+  .lead{margin:20px auto 0;max-width:620px;color:#C8CEDA;font-size:clamp(14.5px,2.4vw,16.5px);line-height:1.85}
   .rule{width:44px;height:2px;background:var(--gold);margin:32px auto 0;opacity:.85}
 
   main{flex:1}
-  .works{padding:8px 0 96px}
+  .works{padding:8px 22px 96px}
   .sect-h{display:flex;align-items:baseline;gap:12px;margin:0 0 22px}
   .sect-h span{font-size:11.5px;letter-spacing:.24em;color:var(--gold);font-weight:700}
   .sect-h h2{margin:0;font-size:17px;font-weight:700;color:#EEF0F5;letter-spacing:-.01em}
 
+  /* ── 카테고리 필터 칩 ───────────────────────────── */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+  .chip{appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(201,178,124,.5);
+        background:transparent;color:#C9CFDA;font:inherit;font-size:13px;font-weight:700;letter-spacing:-.01em;
+        padding:9px 16px;border-radius:999px;cursor:pointer;line-height:1.2;transition:background .15s ease,color .15s ease,border-color .15s ease}
+  .chip:hover{border-color:var(--gold);color:var(--gold-l)}
+  .chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#111A2B}
+  .chip .n{font-size:11.5px;font-weight:800;opacity:.65}
+  .chip:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
+
   /* ── 작업물 카드 그리드 ─────────────────────────────
      새 작업물 추가: 아래 .work 블록 하나를 복사해
-     data-cat · .num · .tag · 영상 · 포스터 · 제목 · 설명만 바꾸면
-     그리드가 자동으로 채워집니다. (feature 클래스를 빼면 일반 카드 폭으로 정렬) */
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:24px;align-items:start}
+     data-cat · .num · .tag · 미디어 · 제목 · 설명만 바꾸면
+     그리드가 자동으로 채워집니다. (feature 클래스는 대표작용 가로형)
+     data-cat: video(영상·광고) / web(홈페이지 제작) */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:24px;align-items:stretch}
 
   .work{background:linear-gradient(180deg,#212C44 0%,#1B2438 100%);border:1px solid rgba(201,178,124,.34);
         border-radius:18px;padding:22px;overflow:hidden}
@@ -67,6 +79,13 @@
   .work-media video{display:block;width:100%;aspect-ratio:9/16;max-height:78vh;border-radius:14px;background:#0B1220;
        border:1px solid rgba(201,178,124,.3);object-fit:cover;box-shadow:0 24px 50px -26px rgba(0,0,0,.9)}
   .work-media .cap{margin:10px 0 0;text-align:center;font-size:11.5px;color:#8F98A8;letter-spacing:.04em}
+
+  /* 웹사이트 카드: 16:10 스크린샷 썸네일 */
+  .work .shot{display:block;position:relative;margin:0 0 18px;aspect-ratio:16/10;border-radius:12px;overflow:hidden;
+              background:#0B1220;border:1px solid rgba(201,178,124,.3);box-shadow:0 18px 40px -24px rgba(0,0,0,.9)}
+  .work .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s ease}
+  .work .shot:hover img{transform:scale(1.035)}
+  .work .shot::after{content:"";position:absolute;inset:0;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04);pointer-events:none}
 
   /* 대표 작업(가로형): 영상 왼쪽 · 설명 오른쪽 */
   .work.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:38px;align-items:center;padding:30px}
@@ -87,8 +106,23 @@
   .work:not(.feature) .specs div{grid-template-columns:54px 1fr}
   .work:not(.feature) .specs dd{font-size:12.5px}
 
+  /* 사이트 카드: 내용 높이가 달라도 버튼을 카드 맨 아래에 맞춤 */
+  .work:not(.feature){display:flex;flex-direction:column}
+  .work:not(.feature) .visit{margin-top:auto;align-self:flex-start}
+  .work:not(.feature) .note{margin-bottom:16px}
+
+  /* 사이트 보기 링크 버튼 */
+  .visit{display:inline-flex;align-items:center;gap:8px;margin-top:18px;min-height:40px;padding:0 16px;border-radius:10px;
+         border:1px solid rgba(201,178,124,.6);color:var(--gold-l);font-size:13.5px;font-weight:800;letter-spacing:-.01em;
+         transition:background .15s ease,color .15s ease,border-color .15s ease}
+  .visit:hover{background:var(--gold);border-color:var(--gold);color:#111A2B}
+  .visit svg{width:14px;height:14px;flex:none}
+
   /* 제작 범위 */
   .scope{margin-top:54px}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:-6px 0 0;font-size:13.5px;line-height:1.6;color:#C8CEDA}
+  .flow b{color:var(--gold-l);font-weight:800}
+  .flow i{font-style:normal;color:var(--gold);opacity:.9}
   .scope-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:18px}
   .scope-item{background:rgba(33,44,68,.55);border:1px solid rgba(201,178,124,.2);border-radius:14px;padding:18px 18px 17px}
   .scope-item .s{display:block;font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:8px}
@@ -110,6 +144,7 @@
 
   @media(max-width:760px){
     .hero{padding:56px 0 46px}
+    .hero .lead br{display:none}
     .works{padding-bottom:72px}
     .work.feature{grid-template-columns:1fr;gap:22px;padding:22px}
     .work.feature .work-media{max-width:250px}
@@ -119,6 +154,7 @@
     .specs dd{font-size:12.8px}
     .nav{gap:12px;font-size:11.5px}
     .brand{font-size:14px}
+    .chip{font-size:12.5px;padding:8px 13px}
   }
   @media(max-width:380px){
     .nav a:not(.on){display:none}
@@ -133,15 +169,15 @@
       <a class="brand" href="/"><i></i>MODELH</a>
       <nav class="nav" aria-label="사이트 메뉴">
         <a href="/">분양 안내</a>
-        <a class="on" href="/portfolio/" aria-current="page">광고대행 포트폴리오</a>
+        <a class="on" href="/portfolio/" aria-current="page">포트폴리오</a>
       </nav>
     </header>
 
     <div class="hero">
-      <p class="kick">AD STUDIO · PORTFOLIO</p>
-      <h1>광고대행 · <b>영상 제작</b> 포트폴리오</h1>
-      <p class="lead">기획부터 대본, 영상, 편집, BGM, 자막까지 한 흐름으로 제작한 광고 영상 작업물입니다.<br>
-        작업이 완성될 때마다 이곳에 순서대로 올립니다.</p>
+      <p class="kick">META ADS · SHORT-FORM · LANDING PAGE</p>
+      <h1>메타 광고 · 숏폼 영상<br><b>홈페이지(전환 랜딩)</b> 제작 포트폴리오</h1>
+      <p class="lead">메타 광고 소재 기획·제작(9:16 릴스·피드)부터 전환 랜딩페이지, 메타 픽셀 세팅까지<br>
+        한 흐름으로 작업한 결과물입니다. 작업이 완성될 때마다 이곳에 순서대로 올립니다.</p>
       <div class="rule"></div>
     </div>
   </div>
@@ -151,9 +187,15 @@
   <div class="wrap works">
     <div class="sect-h"><span>WORKS</span><h2>작업물</h2></div>
 
+    <div class="filters" role="group" aria-label="포트폴리오 분류">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">전체 <span class="n">5</span></button>
+      <button type="button" class="chip" data-filter="video" aria-pressed="false">영상·광고 <span class="n">2</span></button>
+      <button type="button" class="chip" data-filter="web" aria-pressed="false">홈페이지 제작 <span class="n">3</span></button>
+    </div>
+
     <div class="grid" id="works-grid">
-      <!-- ▼ 새 작업물은 이 article.work 블록 하나를 복사해 추가 (feature 클래스는 대표작용 가로형) -->
-      <article class="work feature" data-cat="다큐형 제품광고">
+      <!-- ▼ 새 작업물은 이 article.work 블록 하나를 복사해 추가 (feature 클래스는 대표작용 가로형 / data-cat: video·web) -->
+      <article class="work feature" data-cat="video">
         <div class="work-media">
           <video controls playsinline preload="metadata"
                  poster="/assets/portfolio/poster_alkamedi_doc01_v3.jpg"
@@ -182,34 +224,176 @@
           <p class="note"><b>샘플 포트폴리오 · 실제 집행 전 단계.</b> 영상 속 제품 정보·특허·표시 사항은 제조사 공개 자료와 영상 자체 고지를 따르며, 집행 성과를 나타내는 수치가 아닙니다.</p>
         </div>
       </article>
+
+      <!-- 02 · 부동산·분양 랜딩 -->
+      <article class="work" data-cat="web">
+        <a class="shot" href="https://modelh.kr/ph1603-seocho/" target="_blank" rel="noopener"
+           aria-label="서초 PH1603 프라이빗 오뜨 갤러리 분양 랜딩페이지 새 창에서 보기">
+          <img src="/assets/portfolio/site_ph1603.jpg" width="1280" height="800" loading="lazy" decoding="async"
+               alt="서초 PH1603 프라이빗 오뜨 갤러리 분양 상담 랜딩페이지 화면 — 조감도와 메인 카피, 상담 버튼">
+        </a>
+        <div class="work-head">
+          <span class="num">02</span>
+          <span class="tag">웹사이트 · 분양 랜딩</span>
+        </div>
+        <h3>서초 PH1603 — 프라이빗 오뜨 갤러리 분양 랜딩</h3>
+        <p class="sub">분양 상담 유입용 원페이지 랜딩</p>
+        <p class="desc">남부터미널역 도보 약 3분 · 124세대 서초 PH1603의 사업 개요, 입지, 타입별 평면도, 모델 세대 갤러리, 커뮤니티까지 한 장에 담은 분양 상담 랜딩페이지입니다.<br>
+          상단·중단·하단 고정 바에 전화 상담과 관심고객등록 버튼을 배치했습니다.</p>
+
+        <dl class="specs">
+          <div><dt>구성</dt><dd>사업 개요 · 입지 · 59A/59B 평면도 · 모델 세대 갤러리 · 커뮤니티 · 유의사항</dd></div>
+          <div><dt>기능</dt><dd>가로 스와이프 갤러리(scroll-snap) · 현장 사진·영상 · 반응형 표</dd></div>
+          <div><dt>전환</dt><dd>상단·중단·하단 고정 상담 바 · 전화 상담 · 관심고객등록</dd></div>
+          <div><dt>구현</dt><dd>정적 HTML · GitHub Pages · 모바일 최적화</dd></div>
+        </dl>
+        <p class="note">사업 개요·면적 등 표기 내용은 분양 안내자료 기준이며, 확정 내용은 공급계약서 기준입니다.</p>
+        <a class="visit" href="https://modelh.kr/ph1603-seocho/" target="_blank" rel="noopener">사이트 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+
+      <!-- 03 · 비교견적·전환 랜딩 -->
+      <article class="work" data-cat="web">
+        <a class="shot" href="https://modelh.kr/moving/" target="_blank" rel="noopener"
+           aria-label="이사·입주 한 번에 비교 견적 랜딩페이지 새 창에서 보기">
+          <img src="/assets/portfolio/site_moving.jpg" width="1280" height="800" loading="lazy" decoding="async"
+               alt="이사·입주 한 번에 비교 견적 랜딩페이지 화면 — 다크 네이비·골드 UI와 검색창, 카테고리 필터, 이사 카드 3개">
+        </a>
+        <div class="work-head">
+          <span class="num">03</span>
+          <span class="tag">웹사이트 · 전환 랜딩</span>
+        </div>
+        <h3>이사·입주 한 번에 비교 — 비교견적 전환 랜딩</h3>
+        <p class="sub">메타 광고 유입 · 견적 신청 전환 랜딩</p>
+        <p class="desc">포장이사 3곳 비교부터 입주청소, 커튼·블라인드, 인터넷 사은품까지 한 화면에서 무료 견적을 신청하도록 묶은 다크 네이비·골드 톤의 모바일 우선 랜딩입니다.<br>
+          실시간 검색과 카테고리 필터로 필요한 항목만 골라 신청할 수 있습니다.</p>
+
+        <dl class="specs">
+          <div><dt>디자인</dt><dd>다크 네이비 · 골드 UI · 모바일 우선 원페이지</dd></div>
+          <div><dt>기능</dt><dd>실시간 검색 · 카테고리 필터 · 2열/3열 보기 전환 · FAQ</dd></div>
+          <div><dt>전환</dt><dd>Meta 픽셀 PageView · 견적 신청 클릭 시 표준 이벤트 Lead</dd></div>
+          <div><dt>고지</dt><dd>상단 애드릭스 제휴 고지 · 상담·계약은 각 업체와 진행</dd></div>
+        </dl>
+        <p class="note">표시된 조건은 업체 사정에 따라 달라질 수 있으며, 견적·계약은 연결된 각 업체에서 진행됩니다.</p>
+        <a class="visit" href="https://modelh.kr/moving/" target="_blank" rel="noopener">사이트 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+
+      <!-- 04 · 쇼핑 큐레이션 웹 -->
+      <article class="work" data-cat="web">
+        <a class="shot" href="https://modelh.kr/itemsecret/" target="_blank" rel="noopener"
+           aria-label="오늘 꿀템 쇼핑 큐레이션 웹페이지 새 창에서 보기">
+          <img src="/assets/portfolio/site_itemsecret.jpg" width="1280" height="800" loading="lazy" decoding="async"
+               alt="오늘 꿀템 쇼핑 큐레이션 페이지 화면 — 웜 옐로 대문과 검색창, 오늘의 물건 13개 카드 그리드">
+        </a>
+        <div class="work-head">
+          <span class="num">04</span>
+          <span class="tag">웹사이트 · 큐레이션</span>
+        </div>
+        <h3>오늘 꿀템 — 쇼핑 큐레이션 웹</h3>
+        <p class="sub">릴스·쇼츠와 이어지는 모바일 상품 큐레이션</p>
+        <p class="desc">“쇼츠 보고 오셨죠?”라는 대문처럼 숏폼을 보고 온 방문자가 번호만 따라가면 상품을 바로 찾도록 만든 웜 톤의 모바일 쇼핑 큐레이션 페이지입니다.<br>
+          오늘의 물건 13종 카드 그리드에서 쿠팡·네이버 구매 링크로 연결합니다.</p>
+
+        <dl class="specs">
+          <div><dt>구성</dt><dd>오늘의 물건 카드 그리드 · 번호 배지 · 쿠팡/네이버 구매 버튼</dd></div>
+          <div><dt>기능</dt><dd>번호·상품명 실시간 검색 · 숏폼 번호 매칭 유입 대문</dd></div>
+          <div><dt>기본기</dt><dd>구조화 데이터(JSON-LD) · OG/Twitter 카드 · 모바일 최적화</dd></div>
+          <div><dt>고지</dt><dd>쿠팡 파트너스·네이버·애드릭스 제휴 고지 · 확인일 기준 가격 표기</dd></div>
+        </dl>
+        <p class="note">표시 가격은 확인일 기준이며 판매처 사정에 따라 달라질 수 있습니다.</p>
+        <a class="visit" href="https://modelh.kr/itemsecret/" target="_blank" rel="noopener">사이트 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+
+      <!-- 05 · 캐릭터 숏폼 광고 -->
+      <article class="work feature" data-cat="video">
+        <div class="work-media">
+          <video controls playsinline preload="metadata"
+                 poster="/assets/portfolio/poster_moving_helper.jpg"
+                 width="720" height="1280"
+                 aria-label="이사 비교 서비스 캐릭터 숏폼 광고 영상 — 이사도우미 3D 박스 캐릭터">
+            <source src="/assets/portfolio/moving_helper_v2_sub.mp4" type="video/mp4">
+            이 브라우저는 영상 재생을 지원하지 않습니다. <a href="/assets/portfolio/moving_helper_v2_sub.mp4">영상 파일 내려받기</a>
+          </video>
+        </div>
+        <div class="work-body">
+          <div class="work-head">
+            <span class="num">05</span>
+            <span class="tag">캐릭터 숏폼 · 메타 광고</span>
+          </div>
+          <h3>이사 비교 서비스 — 캐릭터 숏폼 광고 (9:16 · 15초)</h3>
+          <p class="sub">메타 릴스 · 피드용 3D 캐릭터 숏폼 광고</p>
+          <p class="desc">이사 앞에서 막막해하는 3D 박스 캐릭터 ‘이사도우미’가 무료 방문 견적을 안내하는 15초 세로형 광고입니다.<br>
+            차분한 안심 톤 안내 음성과 자막, 체크리스트 화면으로 비교 견적 신청까지 자연스럽게 이어집니다.</p>
+
+          <dl class="specs">
+            <div><dt>포맷</dt><dd>720×1280 (9:16) · 24fps · 15.04초 · H.264 / AAC</dd></div>
+            <div><dt>구성</dt><dd>3D 박스 캐릭터 ‘이사도우미’ · 안내 음성 · 자막 3구간 · 체크리스트 화면</dd></div>
+            <div><dt>제작</dt><dd>기획·프롬프트 설계 · 영상 생성 · 자막 합성 · 검수</dd></div>
+            <div><dt>집행</dt><dd>메타 광고(릴스·피드 9:16) 소재로 사용 · 전환 랜딩 연결</dd></div>
+          </dl>
+          <p class="note"><b>캐릭터 숏폼 광고 사례.</b> 집행 성과를 나타내는 수치(노출·클릭·전환 등)는 표기하지 않습니다.</p>
+        </div>
+      </article>
     </div>
 
     <section class="scope" aria-labelledby="scope-title">
-      <div class="sect-h"><span>PROCESS</span><h2 id="scope-title">제작 범위</h2></div>
+      <div class="sect-h"><span>PROCESS</span><h2 id="scope-title">제작 범위 — 메타 광고 한 바퀴</h2></div>
+      <p class="flow">
+        <b>메타 광고 기획 · 소재 제작(9:16 릴스/피드)</b>
+        <i aria-hidden="true">→</i>
+        <b>전환 랜딩페이지 제작</b>
+        <i aria-hidden="true">→</i>
+        <b>메타 픽셀 세팅</b>
+      </p>
       <div class="scope-grid">
-        <div class="scope-item"><span class="s">01</span><h3>기획 · 대본</h3><p>사실관계를 확인하고 3초 훅이 있는 숏폼 대본을 씁니다.</p></div>
-        <div class="scope-item"><span class="s">02</span><h3>화면 설계</h3><p>장면별 키프레임과 프롬프트를 잡아 9:16 구성을 만듭니다.</p></div>
-        <div class="scope-item"><span class="s">03</span><h3>영상 · 편집</h3><p>클립을 이어 붙이고 전환, 자막 싱크, 필수 표기를 넣습니다.</p></div>
-        <div class="scope-item"><span class="s">04</span><h3>사운드</h3><p>내레이션 호흡을 다듬고 BGM과 음량을 맞춥니다.</p></div>
-        <div class="scope-item"><span class="s">05</span><h3>검수</h3><p>자막·표기·워터마크·전환을 장면별로 다시 확인합니다.</p></div>
+        <div class="scope-item"><span class="s">01</span><h3>기획 · 대본</h3><p>광고 목표와 타깃에 맞춰 3초 훅이 있는 9:16 릴스·피드 대본을 씁니다.</p></div>
+        <div class="scope-item"><span class="s">02</span><h3>영상 소재 제작</h3><p>장면별 키프레임과 프롬프트로 영상을 만들고 전환·자막·내레이션·BGM까지 편집합니다.</p></div>
+        <div class="scope-item"><span class="s">03</span><h3>전환 랜딩페이지</h3><p>광고 메시지와 같은 흐름의 모바일 우선 랜딩을 만들고 신청 버튼·폼·전화 연결을 배치합니다.</p></div>
+        <div class="scope-item"><span class="s">04</span><h3>메타 픽셀 세팅</h3><p>픽셀을 설치하고 PageView·Lead 등 표준 이벤트를 잡아 광고와 랜딩의 전환을 연결합니다.</p></div>
+        <div class="scope-item"><span class="s">05</span><h3>검수 · 표기</h3><p>자막·필수 고지·제휴 고지·모바일 화면을 장면과 뷰포트별로 다시 확인합니다.</p></div>
       </div>
     </section>
 
     <div class="inquiry">
       <b>포트폴리오 문의 / 제작 상담</b>
-      <span>광고 영상 제작 문의는 <a href="/">MODELH 홈</a>을 통해 안내합니다.</span>
+      <span>메타 광고 · 숏폼 영상 · 홈페이지(전환 랜딩) 제작 문의는 <a href="/">MODELH 홈</a>을 통해 안내합니다.</span>
     </div>
-    <p class="disclaim">이 페이지의 작업물은 MODELH 광고대행 포트폴리오용 샘플이며 실제 광고 집행 전 단계입니다. 영상에 포함된 제품 효능·특허·인증 관련 표현은 제조사 공개 자료와 영상 내 고지에 따르며, 실제 광고 집행 시 의료기기 광고 사전 심의 등 관련 규정 확인이 필요합니다.</p>
+    <p class="disclaim">이 페이지의 작업물은 MODELH가 제작한 메타 광고 · 숏폼 영상 · 홈페이지 사례입니다. 01 알카메디 다큐형 영상은 실제 집행 전 단계의 샘플 포트폴리오이며, 영상에 포함된 제품 효능·특허·인증 관련 표현은 제조사 공개 자료와 영상 내 고지에 따르며 실제 광고 집행 시 의료기기 광고 사전 심의 등 관련 규정 확인이 필요합니다. 02~04 사이트 카드의 링크는 실제 운영 중인 페이지로 연결되며, 각 페이지의 가격·조건·표기는 해당 페이지의 고지에 따릅니다. 집행 성과를 나타내는 수치(매출·수주·전환 실적 등)는 표기하지 않습니다.</p>
   </div>
 </main>
 
 <footer>
   <div class="foot">
     <span class="b">MODELH</span>
-    <span class="n">광고 영상 제작 문의는 MODELH 홈페이지를 통해 안내합니다.</span>
+    <span class="n">메타 광고 · 숏폼 영상 · 홈페이지 제작 문의는 MODELH 홈페이지를 통해 안내합니다.</span>
     <span class="n">© 2026 MODELH</span>
   </div>
 </footer>
+
+<script>
+  (function () {
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.filters .chip'));
+    var cards = Array.prototype.slice.call(document.querySelectorAll('#works-grid .work'));
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var f = chip.getAttribute('data-filter');
+        chips.forEach(function (c) {
+          var on = c === chip;
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        cards.forEach(function (card) {
+          var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+          if (show) { card.removeAttribute('hidden'); } else { card.setAttribute('hidden', ''); }
+        });
+      });
+    });
+  })();
+</script>
 
 </body>
 </html>
