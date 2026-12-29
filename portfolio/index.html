@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>메타 광고 · 숏폼 영상 · 홈페이지 제작 포트폴리오 | MODELH</title>
-<meta name="description" content="MODELH의 메타 광고 · 숏폼 영상 · 홈페이지(전환 랜딩) 제작 포트폴리오. 9:16 다큐형·캐릭터 숏폼 광고, 분양·제휴 비교견적 전환 랜딩페이지, 쇼핑 큐레이션 웹까지 실제 작업물 5건을 소개합니다.">
-<meta property="og:title" content="메타 광고 · 숏폼 영상 · 홈페이지 제작 포트폴리오 | MODELH">
-<meta property="og:description" content="메타 광고 소재(9:16 릴스·피드) · 전환 랜딩페이지 · 메타 픽셀 세팅까지 한 흐름으로 만드는 MODELH의 제작 포트폴리오.">
+<title>이로운파트너스 | 메타 광고 · 숏폼 영상 · 전환 랜딩 제작 포트폴리오</title>
+<meta name="description" content="이로운파트너스(Iroun Partners)의 메타 광고 · 숏폼 영상 · 전환 랜딩(홈페이지) 제작 포트폴리오. 제품·브랜드 광고 영상, 분양 랜딩·광고, 제휴·쇼핑 페이지까지 실제 작업물 5건을 소개합니다.">
+<meta property="og:site_name" content="이로운파트너스">
+<meta property="og:title" content="이로운파트너스 | 메타 광고 · 숏폼 영상 · 전환 랜딩 제작 포트폴리오">
+<meta property="og:description" content="메타 광고 소재(9:16 릴스·피드) · 전환 랜딩페이지 · 메타 픽셀 세팅까지 한 흐름으로 만드는 이로운파트너스의 제작 포트폴리오.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://modelh.kr/portfolio/">
 <meta property="og:image" content="https://modelh.kr/assets/portfolio/poster_alkamedi_doc01_v3.jpg">
@@ -27,12 +28,10 @@
   .wrap{max-width:1080px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
 
   header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:26px 0 0}
-  .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.22em;font-size:15px}
-  .brand i{display:inline-block;width:26px;height:1.5px;background:var(--gold);border-radius:2px}
-  .nav{display:flex;gap:18px;font-size:12.5px;letter-spacing:.02em;color:#9AA3B3}
-  .nav a{padding-bottom:3px;border-bottom:1px solid transparent}
-  .nav a.on{color:var(--gold-l);border-bottom-color:rgba(201,178,124,.55)}
-  .nav a:hover{color:var(--gold-l)}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:16.5px;letter-spacing:.04em;white-space:nowrap}
+  .brand i{display:inline-block;width:26px;height:1.5px;background:var(--gold);border-radius:2px;flex:none}
+  .brand .en{font-size:10.5px;font-weight:700;letter-spacing:.2em;color:var(--gold-l);opacity:.9;margin-left:2px}
+  .head-tag{font-size:10.5px;letter-spacing:.2em;color:#7E8798;font-weight:600;white-space:nowrap}
 
   .hero{padding:72px 0 64px;text-align:center}
   .kick{font-size:11.5px;letter-spacing:.32em;color:var(--gold);font-weight:700}
@@ -59,18 +58,23 @@
 
   /* ── 작업물 카드 그리드 ─────────────────────────────
      새 작업물 추가: 아래 .work 블록 하나를 복사해
-     data-cat · .num · .tag · 미디어 · 제목 · 설명만 바꾸면
-     그리드가 자동으로 채워집니다. (feature 클래스는 대표작용 가로형)
-     data-cat: video(영상·광고) / web(홈페이지 제작) */
+     data-category · .num · .kind · 미디어 · 제목 · 설명만 바꾸면
+     탭 카운트와 필터가 자동으로 갱신됩니다. (feature 클래스는 대표작용 가로형)
+     data-category: product-video(제품·브랜드 광고 영상) / housing-landing(분양 랜딩·광고) / affiliate-shop(제휴·쇼핑 페이지)
+     새 카테고리는 .filters 안에 chip 버튼 한 줄(data-filter · data-label)만 추가하세요. */
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:24px;align-items:stretch}
 
   .work{background:linear-gradient(180deg,#212C44 0%,#1B2438 100%);border:1px solid rgba(201,178,124,.34);
         border-radius:18px;padding:22px;overflow:hidden}
+  .work-cat{display:flex;align-items:center;margin-bottom:14px}
+  .cat{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:800;letter-spacing:.02em;
+       color:var(--gold-l);background:rgba(201,178,124,.12);border:1px solid rgba(201,178,124,.5);
+       padding:5px 12px;border-radius:999px;line-height:1.3;white-space:nowrap}
+  .cat::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
   .work-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
   .num{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:24px;padding:0 8px;border-radius:999px;
        border:1px solid rgba(201,178,124,.55);color:var(--gold-l);font-size:11.5px;font-weight:800;letter-spacing:.08em}
-  .tag{display:inline-block;font-size:11px;letter-spacing:.12em;font-weight:700;color:#111A2B;background:var(--gold);
-       padding:5px 10px;border-radius:999px;line-height:1.2}
+  .kind{font-size:12px;font-weight:700;color:#9AA3B3;letter-spacing:.01em}
   .work h3{margin:14px 0 0;font-size:19px;line-height:1.42;font-weight:800;letter-spacing:-.025em;color:#F7F4EC}
   .work .sub{margin:8px 0 0;font-size:13.5px;font-weight:600;color:var(--gold-l);letter-spacing:-.01em}
   .work .desc{margin:8px 0 0;color:#B9C1D0;font-size:14px;line-height:1.75}
@@ -88,7 +92,8 @@
   .work .shot::after{content:"";position:absolute;inset:0;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04);pointer-events:none}
 
   /* 대표 작업(가로형): 영상 왼쪽 · 설명 오른쪽 */
-  .work.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:38px;align-items:center;padding:30px}
+  .work.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px 38px;align-items:center;padding:30px}
+  .work.feature .work-cat{grid-column:1/-1;margin-bottom:0}
   .work.feature .work-media{max-width:300px;margin:0 auto}
   .work.feature h3{font-size:clamp(21px,2.8vw,27px);margin-top:16px}
   .work.feature .desc{font-size:15px}
@@ -139,25 +144,27 @@
   footer{border-top:1px solid rgba(255,255,255,.08);background:#141E31}
   .foot{max-width:1080px;margin:0 auto;padding:26px 22px 34px;display:flex;flex-wrap:wrap;gap:10px 22px;
         align-items:center;justify-content:space-between;color:#7E8798;font-size:12.5px;line-height:1.7}
-  .foot .b{letter-spacing:.22em;font-weight:700;color:#9AA3B3}
+  .foot .b{letter-spacing:.06em;font-weight:800;color:#9AA3B3}
+  .foot .b small{font-size:10px;letter-spacing:.18em;font-weight:700;color:#7E8798;margin-left:4px}
   .foot .n{color:#6C7688}
 
   @media(max-width:760px){
     .hero{padding:56px 0 46px}
     .hero .lead br{display:none}
     .works{padding-bottom:72px}
-    .work.feature{grid-template-columns:1fr;gap:22px;padding:22px}
+    .work.feature{grid-template-columns:1fr;gap:20px;padding:22px}
     .work.feature .work-media{max-width:250px}
     .work.feature h3{font-size:20px}
     .work.feature .desc{font-size:14px}
     .specs div{grid-template-columns:56px 1fr;gap:10px}
     .specs dd{font-size:12.8px}
-    .nav{gap:12px;font-size:11.5px}
-    .brand{font-size:14px}
+    .head-tag{display:none}
+    .brand{font-size:15.5px;gap:10px}
+    .brand .en{font-size:9.5px;letter-spacing:.16em}
     .chip{font-size:12.5px;padding:8px 13px}
   }
   @media(max-width:380px){
-    .nav a:not(.on){display:none}
+    .brand .en{display:none}
   }
 </style>
 </head>
@@ -166,18 +173,17 @@
 <div class="top">
   <div class="wrap">
     <header>
-      <a class="brand" href="/"><i></i>MODELH</a>
-      <nav class="nav" aria-label="사이트 메뉴">
-        <a href="/">분양 안내</a>
-        <a class="on" href="/portfolio/" aria-current="page">포트폴리오</a>
-      </nav>
+      <a class="brand" href="/portfolio/" aria-label="이로운파트너스 포트폴리오">
+        <i></i>이로운파트너스<span class="en">IROUN PARTNERS</span>
+      </a>
+      <span class="head-tag">META ADS · SHORT-FORM · LANDING</span>
     </header>
 
     <div class="hero">
-      <p class="kick">META ADS · SHORT-FORM · LANDING PAGE</p>
-      <h1>메타 광고 · 숏폼 영상<br><b>홈페이지(전환 랜딩)</b> 제작 포트폴리오</h1>
-      <p class="lead">메타 광고 소재 기획·제작(9:16 릴스·피드)부터 전환 랜딩페이지, 메타 픽셀 세팅까지<br>
-        한 흐름으로 작업한 결과물입니다. 작업이 완성될 때마다 이곳에 순서대로 올립니다.</p>
+      <p class="kick">IROUN PARTNERS · PORTFOLIO</p>
+      <h1>메타 광고 · 숏폼 영상<br><b>전환 랜딩</b> 제작 포트폴리오</h1>
+      <p class="lead">이로운파트너스는 메타 광고 소재 기획·제작(9:16 릴스·피드)부터 전환 랜딩페이지, 메타 픽셀 세팅까지<br>
+        한 흐름으로 작업합니다. 완성된 작업물을 이곳에 순서대로 올립니다.</p>
       <div class="rule"></div>
     </div>
   </div>
@@ -188,14 +194,16 @@
     <div class="sect-h"><span>WORKS</span><h2>작업물</h2></div>
 
     <div class="filters" role="group" aria-label="포트폴리오 분류">
-      <button type="button" class="chip" data-filter="all" aria-pressed="true">전체 <span class="n">5</span></button>
-      <button type="button" class="chip" data-filter="video" aria-pressed="false">영상·광고 <span class="n">2</span></button>
-      <button type="button" class="chip" data-filter="web" aria-pressed="false">홈페이지 제작 <span class="n">3</span></button>
+      <button type="button" class="chip" data-filter="all" data-label="전체" aria-pressed="true">전체 <span class="n">5</span></button>
+      <button type="button" class="chip" data-filter="product-video" data-label="제품·브랜드 광고 영상" aria-pressed="false">제품·브랜드 광고 영상 <span class="n">2</span></button>
+      <button type="button" class="chip" data-filter="housing-landing" data-label="분양 랜딩·광고" aria-pressed="false">분양 랜딩·광고 <span class="n">1</span></button>
+      <button type="button" class="chip" data-filter="affiliate-shop" data-label="제휴·쇼핑 페이지" aria-pressed="false">제휴·쇼핑 페이지 <span class="n">2</span></button>
     </div>
 
     <div class="grid" id="works-grid">
-      <!-- ▼ 새 작업물은 이 article.work 블록 하나를 복사해 추가 (feature 클래스는 대표작용 가로형 / data-cat: video·web) -->
-      <article class="work feature" data-cat="video">
+      <!-- ▼ 새 작업물은 이 article.work 블록 하나를 복사해 추가 (data-category로 탭 카운트·필터 자동 반영 / feature 클래스는 대표작용 가로형) -->
+      <article class="work feature" data-category="product-video">
+        <div class="work-cat"><span class="cat">제품·브랜드 광고 영상</span></div>
         <div class="work-media">
           <video controls playsinline preload="metadata"
                  poster="/assets/portfolio/poster_alkamedi_doc01_v3.jpg"
@@ -208,7 +216,7 @@
         <div class="work-body">
           <div class="work-head">
             <span class="num">01</span>
-            <span class="tag">다큐형 · 제품 광고</span>
+            <span class="kind">다큐형 · 제품 광고</span>
           </div>
           <h3>알카메디 알칼리 이온수기 — 다큐멘터리형 숏폼 광고 (9:16 · 46초)</h3>
           <p class="sub">메타 · 릴스 · 쇼츠 광고 제작 사례</p>
@@ -226,7 +234,8 @@
       </article>
 
       <!-- 02 · 부동산·분양 랜딩 -->
-      <article class="work" data-cat="web">
+      <article class="work" data-category="housing-landing">
+        <div class="work-cat"><span class="cat">분양 랜딩·광고</span></div>
         <a class="shot" href="https://modelh.kr/ph1603-seocho/" target="_blank" rel="noopener"
            aria-label="서초 PH1603 프라이빗 오뜨 갤러리 분양 랜딩페이지 새 창에서 보기">
           <img src="/assets/portfolio/site_ph1603.jpg" width="1280" height="800" loading="lazy" decoding="async"
@@ -234,7 +243,7 @@
         </a>
         <div class="work-head">
           <span class="num">02</span>
-          <span class="tag">웹사이트 · 분양 랜딩</span>
+          <span class="kind">웹사이트 · 분양 랜딩</span>
         </div>
         <h3>서초 PH1603 — 프라이빗 오뜨 갤러리 분양 랜딩</h3>
         <p class="sub">분양 상담 유입용 원페이지 랜딩</p>
@@ -254,7 +263,8 @@
       </article>
 
       <!-- 03 · 비교견적·전환 랜딩 -->
-      <article class="work" data-cat="web">
+      <article class="work" data-category="affiliate-shop">
+        <div class="work-cat"><span class="cat">제휴·쇼핑 페이지</span></div>
         <a class="shot" href="https://modelh.kr/moving/" target="_blank" rel="noopener"
            aria-label="이사·입주 한 번에 비교 견적 랜딩페이지 새 창에서 보기">
           <img src="/assets/portfolio/site_moving.jpg" width="1280" height="800" loading="lazy" decoding="async"
@@ -262,7 +272,7 @@
         </a>
         <div class="work-head">
           <span class="num">03</span>
-          <span class="tag">웹사이트 · 전환 랜딩</span>
+          <span class="kind">웹사이트 · 전환 랜딩</span>
         </div>
         <h3>이사·입주 한 번에 비교 — 비교견적 전환 랜딩</h3>
         <p class="sub">메타 광고 유입 · 견적 신청 전환 랜딩</p>
@@ -282,7 +292,8 @@
       </article>
 
       <!-- 04 · 쇼핑 큐레이션 웹 -->
-      <article class="work" data-cat="web">
+      <article class="work" data-category="affiliate-shop">
+        <div class="work-cat"><span class="cat">제휴·쇼핑 페이지</span></div>
         <a class="shot" href="https://modelh.kr/itemsecret/" target="_blank" rel="noopener"
            aria-label="오늘 꿀템 쇼핑 큐레이션 웹페이지 새 창에서 보기">
           <img src="/assets/portfolio/site_itemsecret.jpg" width="1280" height="800" loading="lazy" decoding="async"
@@ -290,7 +301,7 @@
         </a>
         <div class="work-head">
           <span class="num">04</span>
-          <span class="tag">웹사이트 · 큐레이션</span>
+          <span class="kind">웹사이트 · 큐레이션</span>
         </div>
         <h3>오늘 꿀템 — 쇼핑 큐레이션 웹</h3>
         <p class="sub">릴스·쇼츠와 이어지는 모바일 상품 큐레이션</p>
@@ -310,7 +321,8 @@
       </article>
 
       <!-- 05 · 캐릭터 숏폼 광고 -->
-      <article class="work feature" data-cat="video">
+      <article class="work feature" data-category="product-video">
+        <div class="work-cat"><span class="cat">제품·브랜드 광고 영상</span></div>
         <div class="work-media">
           <video controls playsinline preload="metadata"
                  poster="/assets/portfolio/poster_moving_helper.jpg"
@@ -323,7 +335,7 @@
         <div class="work-body">
           <div class="work-head">
             <span class="num">05</span>
-            <span class="tag">캐릭터 숏폼 · 메타 광고</span>
+            <span class="kind">캐릭터 숏폼 · 메타 광고</span>
           </div>
           <h3>이사 비교 서비스 — 캐릭터 숏폼 광고 (9:16 · 15초)</h3>
           <p class="sub">메타 릴스 · 피드용 3D 캐릭터 숏폼 광고</p>
@@ -342,7 +354,7 @@
     </div>
 
     <section class="scope" aria-labelledby="scope-title">
-      <div class="sect-h"><span>PROCESS</span><h2 id="scope-title">제작 범위 — 메타 광고 한 바퀴</h2></div>
+      <div class="sect-h"><span>PROCESS</span><h2 id="scope-title">메타 광고 원스톱 5단계</h2></div>
       <p class="flow">
         <b>메타 광고 기획 · 소재 제작(9:16 릴스/피드)</b>
         <i aria-hidden="true">→</i>
@@ -361,17 +373,18 @@
 
     <div class="inquiry">
       <b>포트폴리오 문의 / 제작 상담</b>
-      <span>메타 광고 · 숏폼 영상 · 홈페이지(전환 랜딩) 제작 문의는 <a href="/">MODELH 홈</a>을 통해 안내합니다.</span>
+      <span>메타 광고 · 숏폼 영상 · 전환 랜딩(홈페이지) 제작 문의는 이로운파트너스로 연락 주시면 안내해 드립니다.</span>
     </div>
-    <p class="disclaim">이 페이지의 작업물은 MODELH가 제작한 메타 광고 · 숏폼 영상 · 홈페이지 사례입니다. 01 알카메디 다큐형 영상은 실제 집행 전 단계의 샘플 포트폴리오이며, 영상에 포함된 제품 효능·특허·인증 관련 표현은 제조사 공개 자료와 영상 내 고지에 따르며 실제 광고 집행 시 의료기기 광고 사전 심의 등 관련 규정 확인이 필요합니다. 02~04 사이트 카드의 링크는 실제 운영 중인 페이지로 연결되며, 각 페이지의 가격·조건·표기는 해당 페이지의 고지에 따릅니다. 집행 성과를 나타내는 수치(매출·수주·전환 실적 등)는 표기하지 않습니다.</p>
+    <p class="disclaim">이 페이지의 작업물은 이로운파트너스가 제작한 메타 광고 · 숏폼 영상 · 홈페이지 사례입니다. 01 알카메디 다큐형 영상은 실제 집행 전 단계의 샘플 포트폴리오이며, 영상에 포함된 제품 효능·특허·인증 관련 표현은 제조사 공개 자료와 영상 내 고지에 따르며 실제 광고 집행 시 의료기기 광고 사전 심의 등 관련 규정 확인이 필요합니다. 02~04 사이트 카드의 링크는 실제 운영 중인 페이지로 연결되며, 각 페이지의 가격·조건·표기는 해당 페이지의 고지에 따릅니다. 집행 성과를 나타내는 수치(매출·수주·전환 실적 등)는 표기하지 않습니다.</p>
   </div>
 </main>
 
 <footer>
+  <!-- 사업자등록번호·사업장 정보는 사업자등록증 수령 후 푸터에 추가 -->
   <div class="foot">
-    <span class="b">MODELH</span>
-    <span class="n">메타 광고 · 숏폼 영상 · 홈페이지 제작 문의는 MODELH 홈페이지를 통해 안내합니다.</span>
-    <span class="n">© 2026 MODELH</span>
+    <span class="b">이로운파트너스<small>IROUN PARTNERS</small></span>
+    <span class="n">메타 광고 · 숏폼 영상 · 전환 랜딩(홈페이지) 제작 포트폴리오</span>
+    <span class="n">© 2026 이로운파트너스</span>
   </div>
 </footer>
 
@@ -379,17 +392,54 @@
   (function () {
     var chips = Array.prototype.slice.call(document.querySelectorAll('.filters .chip'));
     var cards = Array.prototype.slice.call(document.querySelectorAll('#works-grid .work'));
+    var labels = {};
+
+    chips.forEach(function (chip) {
+      var key = chip.getAttribute('data-filter');
+      if (key !== 'all') labels[key] = chip.getAttribute('data-label') || chip.textContent.trim();
+    });
+
+    /* 1) 카드의 data-category를 세어 탭 카운트를 자동으로 맞추고, 빈 카테고리 배지를 채운다 */
+    var counts = { all: cards.length };
+    cards.forEach(function (card) {
+      var key = card.getAttribute('data-category') || '';
+      counts[key] = (counts[key] || 0) + 1;
+
+      var badge = card.querySelector('.cat');
+      if (!badge) {
+        var catRow = card.querySelector('.work-cat');
+        if (!catRow) {
+          catRow = document.createElement('div');
+          catRow.className = 'work-cat';
+          card.insertBefore(catRow, card.firstChild);
+        }
+        badge = document.createElement('span');
+        badge.className = 'cat';
+        catRow.appendChild(badge);
+      }
+      if (!badge.textContent.trim() && labels[key]) badge.textContent = labels[key];
+    });
+
+    chips.forEach(function (chip) {
+      var key = chip.getAttribute('data-filter');
+      var n = chip.querySelector('.n');
+      if (n) n.textContent = (key === 'all') ? cards.length : (counts[key] || 0);
+    });
+
+    /* 2) 필터링 */
+    function applyFilter(key) {
+      chips.forEach(function (c) {
+        c.setAttribute('aria-pressed', c.getAttribute('data-filter') === key ? 'true' : 'false');
+      });
+      cards.forEach(function (card) {
+        var show = (key === 'all') || (card.getAttribute('data-category') === key);
+        if (show) { card.removeAttribute('hidden'); } else { card.setAttribute('hidden', ''); }
+      });
+    }
+
     chips.forEach(function (chip) {
       chip.addEventListener('click', function () {
-        var f = chip.getAttribute('data-filter');
-        chips.forEach(function (c) {
-          var on = c === chip;
-          c.setAttribute('aria-pressed', on ? 'true' : 'false');
-        });
-        cards.forEach(function (card) {
-          var show = (f === 'all') || (card.getAttribute('data-cat') === f);
-          if (show) { card.removeAttribute('hidden'); } else { card.setAttribute('hidden', ''); }
-        });
+        applyFilter(chip.getAttribute('data-filter'));
       });
     });
   })();
